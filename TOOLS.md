@@ -26,6 +26,7 @@ Welcome to our curated list of Ethical Hacking tools! Whether you're a beginner 
 - [shodan.io](https://shodan.io) - Search engine for Internet-connected devices.
 - [predictasearch.com](https://www.predictasearch.com) - Discover exposed EPIs online.
 - [epieos.com](https://epieos.com) - Discover exposed EPIs online.
+- [UserSearch](https://usersearch.com/) - Username, email and phone research across public sources and integrated premium data in one platform. Some username searches need no account; full access requires an account and premium data is paid.
 - [grayhatwarfare.com](https://greyhatwarfare.com) - Search engine for finding open AWS S3 buckets.
 - [dorkgenius.com](https://dorkgenius.com/) - Google dork generator.
 - [generated.photos](https://generated.photos) - AI-generated stock photos.
